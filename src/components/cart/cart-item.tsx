@@ -12,8 +12,6 @@ type CartItemProps = {
 };
 
 const CartItem: React.FC<CartItemProps> = ({ item }) => {
-  // console.log('cart --------  ',item);
-
   const {
     isInStock,
     addItemToCart,
@@ -28,22 +26,19 @@ const CartItem: React.FC<CartItemProps> = ({ item }) => {
     currencyCode: 'PKR',
   });
   const outOfStock = !isInStock(item.id);
-  // console.log('ite cart ', item);
 
   return (
     <div
       className={`group w-full h-auto flex justify-start items-center text-brand-light py-4 md:py-7 border-b border-border-one border-opacity-70 relative last:border-b-0`}
       title={item?.title}
-      // title={item?.name}
     >
       <div className="relative flex rounded overflow-hidden shrink-0 cursor-pointer w-[90px] md:w-[100px] h-[90px] md:h-[100px]">
         <Image
-          src={item?.image ?? '/assets/placeholder/cart-item.svg'}
+          src={item?.image ? `${process.env.NEXT_PUBLIC_IMAGE_URL}${item?.image}` : '/assets/placeholder/cart-item.svg'}
           width={100}
           height={100}
           loading="eager"
           alt={item.title || 'Product Image'}
-          // alt={item.name || 'Product Image'}
           style={{ width: 'auto' }}
           className="object-cover bg-fill-thumbnail"
           unoptimized

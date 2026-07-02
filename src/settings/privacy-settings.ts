@@ -85,7 +85,7 @@ export const privacyPolicy = [
   {
     id: '7',
     title: 'Children’s Privacy',
-    description: `<p>SardarBaba does not knowingly collect data from children under the age of 13. If we discover that a child has provided us with personal information, we will delete it immediately.
+    description: `<p>SARDARSTORE does not knowingly collect data from children under the age of 13. If we discover that a child has provided us with personal information, we will delete it immediately.
 </p>`,
   },
   {

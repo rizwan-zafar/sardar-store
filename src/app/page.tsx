@@ -10,7 +10,7 @@ import MobileNavigation from '@layouts/mobile-navigation/mobile-navigation';
 
  
 export const metadata: Metadata = {
-  title: 'SARDARBABA',
+  title: 'SARDARSTORE',
 };
 
 export default async function Page() {

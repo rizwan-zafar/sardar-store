@@ -80,20 +80,17 @@ const DownloadAppsTwo: React.FC<Props> = ({
   const backgroundSMImage = visibleBanner?.smImage;
 
   return (
-    
+
     <div
       className={cn(
         'relative bg-fill-two overflow-hidden bg-cover bg-top  ',
         className,
       )}
        onClick={() => router.push(`${process.env.NEXT_PUBLIC_WEBSITE_URL}${ROUTES.PRODUCT}/${visibleBanner?.product?.title}`)}
-      // style={{
-      // backgroundImage: `url(${appBG})`,
-      // }}
     >
       <Image
         src={(width &&width <= 900) ? backgroundSMImage|| '/assets/images/page-hero-bg-mobile.png': backgroundImage || '/assets/images/page-hero-bg-mobile.png'}
-                alt={visibleBanner.alt || "Background"}
+                alt={visibleBanner?.alt || "Background"}
 
         layout="fill"
         style={{ position: 'absolute', top: 0, right: 0, bottom: 0, left: 0 }}

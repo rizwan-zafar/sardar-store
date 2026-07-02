@@ -8,9 +8,6 @@ export const CheckoutItem: React.FC<{
   quantity?: string;
   variationName?: string;
 }> = ({ item, quantity, variationName }) => {
-  // console.log('tData ------------', item);
-  // console.log('variationName ------------', variationName);
-
   const { price } = usePrice({
     amount: item.itemTotal,
     currencyCode: 'PKR',
@@ -31,11 +28,7 @@ export const CheckoutItem: React.FC<{
       <div className="flex w-16 h-16 border rounded-md border-border-base shrink-0">
         {Array.isArray(gallery) && gallery?.length > 0 ? (
           <Image
-            src={gallery[0] ?? '/assets/placeholder/order-product.svg'}
-            // src={gallery[0].replace(
-            //   'http://localhost:4000/',
-            //   'http://localhost:5055/',
-            // ) ?? '/assets/placeholder/order-product.svg'}
+            src={gallery[0] ? `${process.env.NEXT_PUBLIC_IMAGE_URL}${gallery[0]}` : '/assets/placeholder/order-product.svg'}
             alt={'item image'}
             className="rounded-md ltr:mr-5 rtl:ml-5"
             width={64}
@@ -44,17 +37,16 @@ export const CheckoutItem: React.FC<{
           />
         ) : (
           <Image
-            src={item.image ?? '/assets/placeholder/order-product.svg'}
+            src={item.image ? `${process.env.NEXT_PUBLIC_IMAGE_URL}${item.image}` : '/assets/placeholder/order-product.svg'}
             alt={'item image'}
             className="rounded-md ltr:mr-5 rtl:ml-5"
             width={64}
-            height={64}
+            height={64} 
             style={{ width: 'auto' }}
           />
         )}
       </div>
       <h6 className="font-normal text-15px text-brand-dark ltr:pl-3 rtl:pr-3">
-        {/* hello */}
         {item.title
           ? item.title
           : generateCartItemName(item.name, item.attributes)}

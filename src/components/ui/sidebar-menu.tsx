@@ -101,10 +101,6 @@ const SidebarMenuItem = ({
     );
   }
 
-  // console.log(">>>>>>> name ", name);
-  // console.log('>>>>>>> subItem ', item);
-  console.log('>>>>>>> formState ', searchParams?.get('category') === formState ?'text-[#02b290]':"");
-
   return (
     <>
       <li
@@ -124,12 +120,16 @@ const SidebarMenuItem = ({
           {icon && (
             <div className="inline-flex shrink-0 2xl:w-12 2xl:h-12 3xl:w-auto 3xl:h-auto">
               <Image
-                src={icon ?? '/assets/placeholder/category-small.svg'}
-                alt={name || 'Categories'}
-                width={40}
-                height={40}
-                style={{ width: 'auto', height: 'auto' }}
-              />
+                  src={
+                    icon
+                      ? `${process.env.NEXT_PUBLIC_IMAGE_URL}/${icon}`
+                      : "/assets/placeholder/category-small.svg"
+                  }
+                  alt={name || "Categories"}
+                  width={40}
+                  height={40}
+                  style={{ width: "auto", height: "auto" }}
+                />
             </div>
           )}
           <span

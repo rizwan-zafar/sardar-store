@@ -72,8 +72,7 @@ const ThumbnailCarousel: React.FC<Props> = ({
               className="flex items-center justify-center"
             >
               <Image
-                // src={item?.original ?? productGalleryPlaceholder}
-                src={item ?? productGalleryPlaceholder}
+                src={item ? `${process.env.NEXT_PUBLIC_IMAGE_URL}${item}` : productGalleryPlaceholder}
                 alt={`Product gallery ${i}`}
                 width={650}
                 height={590}
@@ -118,7 +117,7 @@ const ThumbnailCarousel: React.FC<Props> = ({
             >
               <Image
                 // src={item?.thumbnail ?? productGalleryPlaceholder}
-                src={`${item}` || productGalleryPlaceholder}
+                src={item ? `${process.env.NEXT_PUBLIC_IMAGE_URL}${item}` : productGalleryPlaceholder}
                 alt={`Product thumb gallery ${item}`}
                 width={170}
                 height={170}

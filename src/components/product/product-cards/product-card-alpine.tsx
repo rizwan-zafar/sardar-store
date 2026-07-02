@@ -110,7 +110,7 @@ const ProductCardAlpine: React.FC<ProductProps> = ({ product, className }) => {
         <div className="overflow-hidden mx-auto w-full sm:w-[180px] h-[180px] md:w-[200px] md:h-[200px] transition duration-200 ease-in-out transform group-hover:scale-105 relative">
           {Array.isArray(galleryImgs) && galleryImgs?.length > 0 ? (
             <Image
-              src={galleryImgs[0].replace('4000', '5055')}
+              src={galleryImgs && galleryImgs.length > 0 ? `${process.env.NEXT_PUBLIC_IMAGE_URL}/${galleryImgs[0]}` : productPlaceholder}
               // src={image?.thumbnail ?? productPlaceholder}
               alt={(title as string) || 'Product Image'}
               quality={100}

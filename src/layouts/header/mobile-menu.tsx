@@ -98,7 +98,7 @@ export default function MobileMenu() {
     },
     {
       id: 7,
-      path: 'https://sardar-store-dashboard.vercel.app/login',
+      path: 'https://admin.sardarstore.com/login',
       name: 'Admin',
     },
   ];

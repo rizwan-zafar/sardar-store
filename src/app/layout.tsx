@@ -40,8 +40,8 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    template: 'SARDARBABA | %s',
-    default: 'SARDARBABA',
+    template: 'SARDARSTORE | %s',
+    default: 'SARDARSTORE',
   },
 };
 

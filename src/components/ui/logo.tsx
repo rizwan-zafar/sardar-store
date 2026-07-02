@@ -35,7 +35,7 @@ const Logo: React.FC<React.AnchorHTMLAttributes<{}>> = ({
             fill="#02B290"
           />
         </svg>
-        <p className="">SARDARBABA</p>
+        <p className="">SARDARSTORE</p>
       </div>
       {/* <Image
         src={siteSettings?.logo?.url}

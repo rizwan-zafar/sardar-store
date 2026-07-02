@@ -171,7 +171,7 @@ const HeaderMenu: React.FC<MenuProps> = ({ className }) => {
     },
     {
       id: 7,
-      path: 'https://sardar-store-dashboard.vercel.app/',
+      path: 'https://admin.sardarstore.com/',
       label: 'Admin',
     },
   ];
