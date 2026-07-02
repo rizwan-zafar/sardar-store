@@ -43,8 +43,15 @@ export default function useQueryParam(pathname: string = '/') {
 
   function getParams(url = window.location) {
     const params: any = {};
-    // @ts-ignore
-    new URL(url).searchParams.forEach(function (val: string, key: string) {
+    let parsedUrl: URL;
+
+    try {
+      parsedUrl = new URL(url as string);
+    } catch {
+      return params;
+    }
+
+    parsedUrl.searchParams.forEach(function (val: string, key: string) {
       if (params[key] !== undefined) {
         if (!Array.isArray(params[key])) {
           params[key] = [params[key]];

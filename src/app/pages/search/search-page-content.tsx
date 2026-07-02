@@ -12,9 +12,10 @@ import { useProductsQuery } from '@framework/product/get-all-products';
 export default function SearchPageContent() {
   const pathname = usePathname();
   const { getParams, query } = useQueryParam(pathname ?? '/');
+  const websiteUrl = process.env.NEXT_PUBLIC_WEBSITE_URL ?? 'http://localhost';
   const newQuery: any = getParams(
     // @ts-ignore
-    `${process.env.NEXT_PUBLIC_WEBSITE_URL}${query}`,
+    `${websiteUrl}${query}`,
   );
 
   // console.log('url ------------- ', newQuery);
