@@ -2,7 +2,8 @@
   "env": {
     "NEXT_PUBLIC_REST_API_ENDPOINT": "https://backend.sardarstore.com/api",
     "NEXT_PUBLIC_SITE_URL": "https://www.sardarstore.com/",
-    "NEXT_PUBLIC_LOCAL_API_ENDPOINT": "https://www.sardarstore.com/api"
+    "NEXT_PUBLIC_LOCAL_API_ENDPOINT": "https://www.sardarstore.com/api",
+     "NEXT_PUBLIC_LOCAL_API_OLD": "https://www.sardarstore.com/api"
   },
   "build": {
     "env": {
