@@ -8,12 +8,6 @@ module.exports = {
       {
         protocol: 'http',
         hostname: 'localhost',
-        port: '4000',
-        pathname: '/upload/**',
-      },
-      {
-        protocol: 'http',
-        hostname: 'localhost',
         port: '5055',
         pathname: '/upload/**',
       },
@@ -31,13 +25,7 @@ module.exports = {
       },
       {
         protocol: 'https',
-        hostname: 'lihabackend.mayonity.com',
-        port: '',
-        pathname: '/upload/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'sardarstore.backend.mayonity.com',
+        hostname: 'backend.sardarstore.com',
         port: '',
         pathname: '/upload/**',
       }
